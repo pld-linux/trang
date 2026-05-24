@@ -2,7 +2,7 @@ Summary:	Application for converting different XML schema languages to and from R
 Summary(pl.UTF-8):	Aplikacja do konwersji różnych języków schematów XML na i z RELAX NG
 Name:		trang
 Version:	20091111
-Release:	1
+Release:	2
 License:	BSD
 Group:		Applications/Text
 #Source0Download: http://code.google.com/p/jing-trang/downloads/list
