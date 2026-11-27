@@ -1,14 +1,14 @@
 Summary:	Application for converting different XML schema languages to and from RELAX NG
 Summary(pl.UTF-8):	Aplikacja do konwersji różnych języków schematów XML na i z RELAX NG
 Name:		trang
-Version:	20091111
-Release:	2
+Version:	20241231
+Release:	1
 License:	BSD
 Group:		Applications/Text
-#Source0Download: http://code.google.com/p/jing-trang/downloads/list
-Source0:	http://jing-trang.googlecode.com/files/%{name}-%{version}.zip
-# Source0-md5:	9d31799b948c350850eb9dd14e5b832d
-URL:		http://code.google.com/p/jing-trang/
+#Source0Download:	https://github.com/relaxng/jing-trang/releases
+Source0:	https://github.com/relaxng/jing-trang/releases/download/V%{version}/%{name}-%{version}.zip
+# Source0-md5:	2286b029775b6bf8b1a67df1579e9b02
+URL:		https://relaxng.org/jclark/trang.html
 Requires:	jre
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
